@@ -53,7 +53,7 @@ const App = () => {
   return (
     <div className="text-white bg-slate-950 min-h-screen flex items-center justify-center">
       <div className="max-w-xl mx-auto px-5 flex flex-col items-center justify-center my-5">
-        <h1 className="text-xl font-bold">Amin 😎</h1>
+        <h1 className="text-xl font-bold">Daha 17 Game</h1>
         <button
           className="bg-indigo-600 px-3 py-2 mt-5 rounded-xl font-medium transition-all duration-300 hover:bg-indigo-700 active:scale-95 cursor-pointer"
           onClick={suffleCard}

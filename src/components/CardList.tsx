@@ -30,7 +30,7 @@ const CardItem: FC<CardItemProps> = ({
         />
         <img
           onClick={handleClick}
-          src="/images/logo.jpg"
+          src="/images/cover.png"
           className={`w-full h-full object-cover block border-2 rounded-md transition-all ease-in duration-200 ${flipped ? "delay-0 rotate-y-90" : "delay-200"}`}
           alt="back"
         />

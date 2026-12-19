@@ -60,7 +60,7 @@ const App = () => {
         >
           New Game
         </button>
-        <div className="mt-10 grid grid-cols-4 gap-5">
+        <div className="mt-10 grid grid-cols-4 gap-3">
           {cards.map((item, index) => (
             <CardItem
               key={index}
